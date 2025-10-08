@@ -53,17 +53,6 @@
   </a>
 </p>
 
-
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohdazimi&show_icons=true&theme=tokyonight" height="160px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohdazimi&layout=compact&theme=tokyonight" height="160px"/>
-</p>
-
----
-
 ### ⚡ Quote I Live By  
 > “Code with logic, design with purpose, and learn with curiosity.”  
 Let’s build something extraordinary together 🚀
